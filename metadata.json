@@ -1,0 +1,6 @@
+{
+  "name": "SW Focus",
+  "description": "Gestionnaire des tâches et minuteur haute horlogerie Smart Work Focus avec Pomodoro adaptatif et widgets hors ligne.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

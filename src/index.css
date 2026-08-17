@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+}
+
+.font-cinzel {
+  font-family: 'Cinzel', serif;
+}
+
+.font-outfit {
+  font-family: 'Outfit', sans-serif;
+}
+
+.font-mono-luxury {
+  font-family: 'JetBrains Mono', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Haute Horlogerie styling */
+.radial-guilloche-gold {
+  background: radial-gradient(circle at 50% 50%, rgba(217, 119, 6, 0.15) 0%, rgba(20, 20, 22, 0.95) 75%, #0c0a09 100%);
+}
+
+.radial-guilloche-emerald {
+  background: radial-gradient(circle at 50% 50%, rgba(5, 150, 105, 0.18) 0%, rgba(6, 44, 33, 0.92) 75%, #022c22 100%);
+}
+
+.radial-guilloche-celestial {
+  background: radial-gradient(circle at 50% 50%, rgba(59, 130, 246, 0.15) 0%, rgba(15, 23, 42, 0.95) 75%, #030712 100%);
+}
+
+.metallic-gold-bevel {
+  border: 1px solid rgba(245, 158, 11, 0.3);
+  box-shadow: inset 0 1px 1px rgba(251, 191, 36, 0.4), 0 4px 20px rgba(0, 0, 0, 0.6);
+}
+
+.metallic-silver-bevel {
+  border: 1px solid rgba(226, 232, 240, 0.25);
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.35), 0 4px 20px rgba(0, 0, 0, 0.6);
+}
+
+.gold-glow {
+  box-shadow: 0 0 25px rgba(245, 158, 11, 0.25);
+}
+
+.emerald-glow {
+  box-shadow: 0 0 25px rgba(16, 185, 129, 0.25);
+}
+
+.blue-glow {
+  box-shadow: 0 0 25px rgba(59, 130, 246, 0.25);
+}
+
+/* Custom smooth scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(12, 10, 9, 0.6);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(217, 119, 6, 0.3);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(217, 119, 6, 0.6);
+}
+
